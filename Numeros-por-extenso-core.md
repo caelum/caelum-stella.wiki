@@ -15,7 +15,7 @@ Se você preferir, pode imprimir o número sem a unidade, basta alterar o conver
 
 ```java
 NumericToWordsConverter converter;  
-converter = new NumericToWordsConverter(new FormatoDeInteiro());  
+converter = new NumericToWordsConverter(new InteiroSemFormato());  
 double numero = 1000150.99;  
 String extenso = converter.toWords(numero);  
 System.out.println(extenso);

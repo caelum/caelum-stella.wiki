@@ -1,7 +1,7 @@
 #Produzindo mensagens de validação
 
 ## Motivação
-Ao identificar um documento inválido, na camada de apresentação, devemos notificar o usuário com um mensagem. Dependendo do contexto, podemos sentir a necessidade de apresentar mensagens personalizadas, como por exemplo em diferentes idiomas ou simplesmente seguir um padrão de mensagem. Dessa necessidade surgiu a interface `br.com.caelum.stella.MessageProducer`. As classes que a implementam são responsáveis por fornecer uma mensagem de validação para cada erro.
+Ao identificar um documento inválido, na camada de apresentação, devemos notificar o usuário com uma mensagem. Dependendo do contexto, podemos sentir a necessidade de apresentar mensagens personalizadas, como por exemplo em diferentes idiomas ou simplesmente seguir um padrão de mensagem. Dessa necessidade surgiu a interface `br.com.caelum.stella.MessageProducer`. As classes que a implementam são responsáveis por fornecer uma mensagem de validação para cada erro.
 
 Neste módulo estão disponíveis a `ResourceBundleMessageProducer` e a `SimpleMessageProducer`.
 

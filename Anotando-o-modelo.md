@@ -16,7 +16,7 @@ public class Empresa {
         return nome;  
     }  
 
-    // Uma representação válida par CNPJ, não nula.
+    // Uma representação válida para CNPJ, não nula.
     // Podemos anotar tanto os atributos quanto seus métodos getters
     @CNPJ  
     @NotNull  

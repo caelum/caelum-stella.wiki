@@ -22,3 +22,4 @@ Lista de jars necessários no classpath:
 Para saber mais sobre o Caelum Stella Boleto, consulte os links abaixo:
 
 * [[Gerando Boletos|gerando-boleto]]
+* [[Customizando Boletos|customizando-o-layout-dos-boletos]]
